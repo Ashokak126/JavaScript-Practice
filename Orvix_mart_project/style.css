@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.head h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.head h3 {
+    font-size: 18px;
+    color: #bfdbfe;
+    font-weight: normal;
+}
+
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.container > h2 {
+    color: #172554;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+
+/* Product Cards Layout */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Category Headings */
+.cards > h2 {
+    grid-column: 1 / 4;
+    color: #172554;
+    font-size: 25px;
+    margin-top: 20px;
+    padding-bottom: 10px;
+    
+}
+
+
+/* Individual Product Cards */
+.card1,
+.card2,
+.card3,
+.card4,
+.card5,
+.card6,
+.card7,
+.card8,
+.card9 {
+    background-color: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Card Hover Effect */
+.card1:hover,
+.card2:hover,
+.card3:hover,
+.card4:hover,
+.card5:hover,
+.card6:hover,
+.card7:hover,
+.card8:hover,
+.card9:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Product Names */
+.cards > div > h2 {
+    color: #1e293b;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+
+/* Product Prices */
+.cards span {
+    display: block;
+    color: #475569;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+
+/* Buy Now Buttons */
+.cards button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 25px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cards button:hover {
+    background-color: #1d4ed8;
+}
+.footer {
+    background-color: transparent;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 30px;
+}
+.welcome {
+    color: #172554;
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.summary {
+    color: #222;
+    font-size: 21px;
+    font-weight: normal;
+    line-height: 1.8;
+    border: 2px solid #172554;
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 650px;
+    margin: 0 auto;
+    min-height: 100px;
+}
+.summary p {
+    font-size: 17px;
+    margin: 8px 0;
+}
+.summary h3 {
+    margin-top: 12px;
+    color: #172554;
+}

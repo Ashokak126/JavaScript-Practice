@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable Concepts Learning Lab</title>
+    <link rel="stylesheet" href="/node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+
+    <header class="header">
+        <img class="logo" src="images/Variables_Concept_logo.png" alt="logo" width="100px">
+
+        <div class="header-text">
+            <h1>VARIABLE CONCEPTS LAB</h1>
+            <p>Explore JavaScript Variables Interactively</p>
+        </div>
+    </header>
+
+    <section class="welcome">
+        <div class="welcome-content">
+            
+           <h2>Welcome to the Learning Lab</h2>
+           <img class="middle-img" src="images/Variable_Banner.png" alt="lab-banner" width="1300px" height="350px">
+            <p> Learn how JavaScript variables work by performing experiments and observing the output.</p>
+        </div>
+
+     </section>
+
+    <main class="lab-container">
+
+        <h2 class="section-title">Explore Your Labs</h2>
+
+        <div class="lab-grid">  
+
+            <div class="lab-card">
+                <span class="lab-number">01</span>
+                <h3>VAR LAB</h3>
+
+                <p>
+                    Explore declaration, initialization
+                    and reassignment.
+                </p>
+
+                <label for="varName">Variable Name</label>
+                <input type="text" id="varName" value="student Name">
+
+                <label for="varValue">Variable Value</label>
+                <input type="text" id="varValue" value="Ashok AK" readonly>
+
+                <button onclick="runVarLab()">
+                    Run VAR Experiment
+                </button>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">02</span>
+                <h3>LET LAB</h3>
+
+                <p> Explore block scope and reassignment.</p>
+                <label for="initialScore">Initial Value</label>
+                <input type="number" id="initialScore" value="75">
+
+                <label for="newScore">New Value</label>
+                <input type="number" id="newScore" value="95">
+
+                <button onclick="runLetLab()">
+                    Run LET Experiment
+                </button>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">03</span>
+                <h3>CONST LAB</h3>
+
+                <p>
+                    Explore constant variables and reassignment.
+                </p>
+
+                <label for="courseName">Initial Value</label>
+                <input type="text" id="courseName" value="JavaScript">
+
+                <button onclick="runConstLab()">
+                    Run CONST Experiment
+                </button>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">04</span>
+                <h3>UNDEFINED LAB</h3>
+
+                <p>
+                    Observe the value of a declared but
+                    uninitialized variable.
+                </p>
+
+                <button onclick="runUndefinedLab()">
+                    Run Undefined Experiment
+                </button>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">05</span>
+                <h3>SCOPE LAB</h3>
+
+                <p>Explore function scope and block scope.</p>
+                 <button onclick="runScopeLab()">
+                    Run Scope Experiment
+                </button>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">06</span>
+                <h3>HOISTING LAB</h3>
+
+                <p>Explore how var behaves before its declaration.</p>
+                <button onclick="runHoistingLab()">
+                    Run Hoisting Experiment
+                </button>
+            </div>
+
+        </div>
+     </main>
+
+    <footer>
+        <p>Variable Concepts Learning Lab | JavaScript Practice </p>
+    </footer>
+
+   <script src="script.js"></script>
+
+</body>
+</html>
